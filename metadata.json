@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A beginner-friendly college Student Management System with student CRUD operations, dashboard metrics, search, and department/year filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

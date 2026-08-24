@@ -1,0 +1,20 @@
+import { Router } from 'express';
+import {
+  getAllStudents,
+  getStudentById,
+  createStudent,
+  updateStudent,
+  deleteStudent,
+  seedSampleData,
+} from '../controllers/studentController';
+
+const router = Router();
+
+router.get('/', getAllStudents);
+router.get('/:id', getStudentById);
+router.post('/', createStudent);
+router.put('/:id', updateStudent);
+router.delete('/:id', deleteStudent);
+router.post('/seed/reset', seedSampleData);
+
+export default router;
